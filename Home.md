@@ -53,5 +53,5 @@ Welcome to the clhenrick portfolio wiki!
 7. add the remote to git
 
     ```
-    git remote add <remote_name> user@hostname:projects/clhenrick.io.git
+    git remote add <remote_name> username@host_alias:projects/clhenrick.io.git
     ```
