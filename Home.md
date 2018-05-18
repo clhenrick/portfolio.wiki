@@ -39,3 +39,19 @@ Welcome to the clhenrick portfolio wiki!
     cd ~/projects/portfolio
     bundle install
     ```
+6. create an ssh entry for the host 
+
+    ```
+    vim ~/.ssh/config
+
+    Host <host_alias>
+      User <username>
+      HostName <ip_address>
+      Port <port>
+    ```
+
+7. add the remote to git
+
+    ```
+    git remote add <remote_name> user@hostname:projects/clhenrick.io.git
+    ```
